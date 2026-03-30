@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #2aa9e0 !important;
+}
+/* Header */
+.header1 {
+padding: 20px 40px;
+font-size: 22px;
+font-weight: bold;
+align-items: center;
+justify-content: center;
+display: flex;
+
+}
+
+.header1 .logo{
+    height: 8rem;
+    width: 13rem;
+}
+.header1 a{
+  text-decoration: none;
+  color: #4facfe;
+}
+
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: 50px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Progress Bar */
+.progress-container {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.progress-container::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  height: 4px;
+  width: 100%;
+  background: #ddd;
+  transform: translateY(-50%);
+}
+
+.progress {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  height: 4px;
+  background: #4facfe;
+  width: 0%;
+  transform: translateY(-50%);
+  transition: 0.3s;
+}
+
+/* Circles */
+.circle {
+  width: 40px;
+  height: 40px;
+  background: white;
+  border: 3px solid #ddd;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.circle.active {
+  border-color: #4facfe;
+}
+
+/* Steps */
+.step {
+  display: none;
+}
+
+.step.active {
+  display: block;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+/* Fields */
+.field {
+  position: relative;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* Label */
+.field label {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+/* Floating */
+.field input:focus + label,
+.field input:not(:placeholder-shown) + label {
+  top: -8px;
+  font-size: 11px;
+  color: #4facfe;
+  background: white;
+  padding: 0 4px;
+}
+
+/* Buttons */
+button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  border: none;
+  background: #4facfe;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+}
